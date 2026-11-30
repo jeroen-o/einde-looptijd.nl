@@ -210,3 +210,4 @@ h3{font-size:1.2rem}
 .kicker{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--yellow-dark);margin:14px 0 4px}
 .sources{font-size:.82rem;color:var(--muted);border-top:1px solid var(--blue-light);padding-top:16px;margin-top:20px}
 .sources a{font-weight:600}
+@media (max-width:640px){.site-footer .bottom nav{flex-direction:column;gap:6px}.site-footer .bottom nav a{border-left:0;padding:0}}
