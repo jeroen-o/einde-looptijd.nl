@@ -207,3 +207,6 @@ h3{font-size:1.2rem}
 .person .li:hover{text-decoration:underline}
 @media (max-width:860px){.team{grid-template-columns:1fr}}
 .footer-logo{height:30px;width:auto;margin-bottom:24px}
+.kicker{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--yellow-dark);margin:14px 0 4px}
+.sources{font-size:.82rem;color:var(--muted);border-top:1px solid var(--blue-light);padding-top:16px;margin-top:20px}
+.sources a{font-weight:600}
