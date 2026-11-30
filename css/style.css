@@ -192,3 +192,18 @@ h3{font-size:1.2rem}
   body{background:#fff}
   .card{clip-path:none;border:1px solid #ccc}
 }
+
+/* ---------- Contactpersonen (footer) ---------- */
+.team{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-bottom:56px;margin-bottom:56px;border-bottom:1px solid #333}
+.team h3{color:var(--yellow);font-size:1.25rem;margin-bottom:1em}
+.people{display:grid;gap:22px}
+.person{display:flex;gap:16px;align-items:flex-start;line-height:1.55}
+.person img{width:64px;height:70px;object-fit:cover;flex:0 0 auto;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);background:#222}
+.person strong{display:block;color:#fff;font-size:1rem}
+.person span{display:block;color:#ccc;font-size:.85rem}
+.person .role{color:#fff;opacity:.75;margin-bottom:4px}
+.person a{color:#fff}
+.person .li{display:inline-block;margin-top:4px;color:var(--yellow);font-weight:700;font-size:.8rem}
+.person .li:hover{text-decoration:underline}
+@media (max-width:860px){.team{grid-template-columns:1fr}}
+.footer-logo{height:30px;width:auto;margin-bottom:24px}
